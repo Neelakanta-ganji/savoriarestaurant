@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Savoria | Delicious Food, Fast</title>
+    <!-- Phosphor Icons for modern UI icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="container flex justify-between items-center navbar-content">
+        <a href="#" class="brand text-primary">Savoria<span class="text-accent">.</span></a>
+        <ul class="nav-links flex gap-6 items-center">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#best-sellers">Best Sellers</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+        <a href="https://wa.me/919392799404" target="_blank" class="btn btn-primary sticky-cta"><i class="ph ph-whatsapp-logo"></i> Order Now</a>
+      </div>
+    </nav>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919392799404" target="_blank" class="floating-whatsapp" style="position:fixed; bottom:30px; right:30px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:2rem; box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3); z-index:1000; transition: transform 0.3s ease;">
+      <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+    <style>
+      .floating-whatsapp:hover { transform: translateY(-5px) scale(1.05); }
+    </style>
+
+    <!-- Hero Section -->
+    <section class="hero flex items-center" id="home">
+      <div class="container grid grid-cols-2 items-center">
+        <div class="hero-content fade-up visible">
+          <span class="section-subtitle">Fresh & Delicious</span>
+          <h1>Satisfy Your Cravings with Every Bite.</h1>
+          <p>Experience the perfect blend of rich flavors, warm ambiance, and exceptional service. Whether you're dining in or ordering out, we bring joy to your table.</p>
+          <div class="hero-actions flex gap-4 mt-8">
+            <a href="https://wa.me/919392799404" target="_blank" class="btn btn-primary"><i class="ph ph-whatsapp-logo"></i> WhatsApp Order</a>
+            <a href="#location" class="btn btn-outline">Find Us</a>
+          </div>
+          <div class="hero-stats flex gap-8 mt-8">
+            <div>
+              <h3 class="text-primary">4.9/5</h3>
+              <p>Customer Rating</p>
+            </div>
+            <div>
+              <h3 class="text-primary">30m</h3>
+              <p>Fast Delivery</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image fade-up visible" style="transition-delay: 0.2s;">
+          <div class="image-wrapper">
+            <img src="/hero_food_dish_1774519298935.png" alt="Delicious Gourmet Burger" />
+            <div class="floating-badge">
+              <i class="ph-fill ph-star text-accent" style="font-size: 1.5rem;"></i>
+              <span style="color: var(--text-dark);">Top Rated Dish</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="section best-sellers" id="best-sellers">
+      <div class="container">
+        <div class="section-title-wrap fade-up visible">
+          <span class="section-subtitle">Our Pride</span>
+          <h2>Most Loved by Customers</h2>
+          <p>Our signature dishes crafted with passion and the finest ingredients.</p>
+        </div>
+        <div class="grid grid-cols-3">
+          <!-- Item 1 -->
+          <div class="food-card fade-up visible">
+            <div class="card-img">
+              <img src="/best_seller_pizza_1774519316088.png" alt="Wood-fired Pepperoni Pizza" />
+              <button class="add-to-cart" onclick="window.open('https://wa.me/919392799404?text=I%20would%20like%20to%20order%20the%20Artisan%20Pepperoni%20Pizza', '_blank')"><i class="ph ph-plus"></i></button>
+            </div>
+            <div class="card-content">
+              <div class="flex justify-between items-center mb-2">
+                <h3>Artisan Pepperoni</h3>
+                <span class="price text-primary font-bold">₹650</span>
+              </div>
+              <p>Wood-fired crust, San Marzano tomato sauce, mozzarella, and crispy pepperoni.</p>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div class="food-card fade-up visible" style="transition-delay: 0.1s;">
+            <div class="card-img">
+              <img src="/best_seller_pasta_1774519334157.png" alt="Creamy Truffle Pasta" />
+              <button class="add-to-cart" onclick="window.open('https://wa.me/919392799404?text=I%20would%20like%20to%20order%20the%20Creamy%20Truffle%20Pasta', '_blank')"><i class="ph ph-plus"></i></button>
+            </div>
+            <div class="card-content">
+              <div class="flex justify-between items-center mb-2">
+                <h3>Creamy Truffle Pasta</h3>
+                <span class="price text-primary font-bold">₹850</span>
+              </div>
+              <p>Handmade tagliatelle, rich truffle cream, perfectly melted parmesan, and fresh herbs.</p>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div class="food-card fade-up visible" style="transition-delay: 0.2s;">
+            <div class="card-img">
+              <img src="/hero_food_dish_1774519298935.png" alt="Savoria Double Burger" />
+              <button class="add-to-cart" onclick="window.open('https://wa.me/919392799404?text=I%20would%20like%20to%20order%20the%20Savoria%20Double', '_blank')"><i class="ph ph-plus"></i></button>
+            </div>
+            <div class="card-content">
+              <div class="flex justify-between items-center mb-2">
+                <h3>Savoria Double</h3>
+                <span class="price text-primary font-bold">₹450</span>
+              </div>
+              <p>Two juicy beef patties, melted cheddar, house sauce, and crispy onions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section-title-wrap fade-up visible">
+          <span class="section-subtitle">Discover</span>
+          <h2>Our Delicious Menu</h2>
+          <p>Carefully curated dishes to satisfy every palate.</p>
+        </div>
+        
+        <div class="menu-categories flex justify-center gap-4 fade-up visible">
+          <button class="btn btn-primary">All</button>
+          <button class="btn btn-outline">Starters</button>
+          <button class="btn btn-outline">Mains</button>
+          <button class="btn btn-outline">Desserts</button>
+        </div>
+
+        <div class="grid grid-cols-2 mt-8 fade-up visible">
+          <!-- Item A -->
+          <div class="menu-item flex justify-between items-center">
+            <div class="menu-info">
+              <h3>Crispy Calamari</h3>
+              <p>Served with house-made marinara and lemon wedge.</p>
+            </div>
+            <span class="price text-primary font-bold">₹350</span>
+          </div>
+          <!-- Item B -->
+          <div class="menu-item flex justify-between items-center">
+            <div class="menu-info">
+              <h3>Truffle Fries</h3>
+              <p>Parmesan, parsley, white truffle oil.</p>
+            </div>
+            <span class="price text-primary font-bold">₹250</span>
+          </div>
+          <!-- Item C -->
+          <div class="menu-item flex justify-between items-center">
+            <div class="menu-info">
+              <h3>Grilled Salmon</h3>
+              <p>Asparagus, lemon butter sauce, garlic mash.</p>
+            </div>
+            <span class="price text-primary font-bold">₹1200</span>
+          </div>
+          <!-- Item D -->
+          <div class="menu-item flex justify-between items-center">
+            <div class="menu-info">
+              <h3>Ribeye Steak</h3>
+              <p>12oz cut, herb butter, roasted roots.</p>
+            </div>
+            <span class="price text-primary font-bold">₹2500</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-title-wrap fade-up visible">
+          <span class="section-subtitle">Experience</span>
+          <h2>A Glimpse of Savoria</h2>
+        </div>
+        <div class="gallery-grid grid grid-cols-4">
+          <div class="gallery-item fade-up visible">
+            <img src="/gallery_interior_1774520477969.png" alt="Restaurant Interior" />
+          </div>
+          <div class="gallery-item fade-up visible" style="transition-delay: 0.1s;">
+            <img src="/best_seller_pizza_1774519316088.png" alt="Pizza" />
+          </div>
+          <div class="gallery-item fade-up visible" style="transition-delay: 0.2s;">
+            <img src="/gallery_cocktail_1774520493597.png" alt="Cocktail" />
+          </div>
+          <div class="gallery-item fade-up visible" style="transition-delay: 0.3s;">
+            <img src="/best_seller_pasta_1774519334157.png" alt="Pasta" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews" id="reviews" style="background: var(--bg-warm);">
+      <div class="container text-center">
+        <div class="section-title-wrap fade-up visible">
+          <span class="section-subtitle">Testimonials</span>
+          <h2>What Our Guests Say</h2>
+        </div>
+        <div class="review-card fade-up visible">
+          <div class="stars text-accent mb-2">
+            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+          </div>
+          <p class="review-text">"Absolutely the best dining experience we've had this year. The truffle pasta was out of this world, and the ambiance is stunning. Highly recommend ordering the signature cocktail!"</p>
+          <div class="reviewer mt-4">
+            <h4 class="text-primary font-bold">- Sarah & James</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Footer -->
+    <footer class="footer" id="location">
+      <div class="container grid grid-cols-3 fade-up visible">
+        <div class="footer-brand">
+          <a href="#" class="brand text-primary mb-2 display-block">Savoria<span class="text-accent">.</span></a>
+          <p>Delivering joy to your table, one plate at a time.</p>
+          <div class="social-links flex gap-4 mt-4 text-primary">
+            <i class="ph-fill ph-instagram-logo"></i>
+            <i class="ph-fill ph-facebook-logo"></i>
+            <i class="ph-fill ph-twitter-logo"></i>
+          </div>
+        </div>
+        <div class="footer-contact">
+          <h3 class="mb-2">Contact & Visit</h3>
+          <p><i class="ph ph-map-pin"></i> 123 Culinary Blvd, Food City</p>
+          <p><i class="ph ph-phone"></i> (555) 123-4567</p>
+          <p><i class="ph ph-envelope"></i> hello@savoria.com</p>
+          <div class="map-embed mt-4" style="border-radius:12px; overflow:hidden;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.321045952327!2d78.3682977!3d17.4443213!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDI2JzM5LjYiTiA3OMKwMjInMDYuMCJF!5e0!3m2!1sen!2sin!4v1655381831823!5m2!1sen!2sin" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+        <div class="footer-hours">
+          <h3 class="mb-2">Opening Hours</h3>
+          <p>Mon - Fri: 11:00 AM - 10:00 PM</p>
+          <p>Sat - Sun: 10:00 AM - 11:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        <p>&copy; 2026 Savoria Restaurant. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
